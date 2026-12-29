@@ -18,6 +18,5 @@ server.use(/^(?!\/(public|livros|autores|categorias)).*$/, authenticationMiddlew
 server.use(router) //rotas na prota 3000
 
 server.listen(8000, () => {
-  console.log("Welcome Allbooks API")
-  console.log("API access by url http://localhost:8000")
+  console.log("API access in http://localhost:8000")
 })
